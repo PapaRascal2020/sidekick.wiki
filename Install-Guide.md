@@ -44,3 +44,21 @@ Run your migrations using the command below:
 ```
 
 After the `.env` is updated you can start testing the package.
+
+### The Sidekick Playground
+
+In order to see some examples of Sidekick in action I have created a playground.
+This is not available by default because some may not wish to use it.
+
+If you would like to use it run the following artisan command to install the playground:
+
+```bash
+  php artisan sidekick:install
+```
+This will install the routes and views into your application.
+
+After the install you can access the playground at: 
+
+```
+/sidekick/playground
+```
