@@ -4,7 +4,7 @@
 <img src="https://camo.githubusercontent.com/93a58fa85b242fbcb8d237d3ca6bdaedecee7a627bead7ee6d6191e3b49d8590/68747470733a2f2f686f706566756c2d6d6973742e6c6f6e312e63646e2e6469676974616c6f6365616e7370616365732e636f6d2f736964656b69636b5f6e65772e706e67" alt="" />
 </p>
 
-## Video Trailer of Features
+## Video Demo
 
 https://github.com/user-attachments/assets/16545f4f-6da3-41c4-a7d5-eb8dc05c2b27
 
