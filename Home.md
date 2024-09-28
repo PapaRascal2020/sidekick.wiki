@@ -5,7 +5,8 @@
 </p>
 
 ## Video Trailer of Features
-https://github.com/user-attachments/assets/7c2d2c61-a645-41cb-b59f-d821a63bb7d3
+
+https://github.com/user-attachments/assets/16545f4f-6da3-41c4-a7d5-eb8dc05c2b27
 
 ## Ways to Contribute
 
